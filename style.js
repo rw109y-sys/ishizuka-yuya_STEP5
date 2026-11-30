@@ -71,6 +71,11 @@ addBtn.addEventListener("click", () => {
         }
     });
 
+    actionTd.appendChild(deleteBtn);
+    tr.appendChild(contentTd);
+    tr.appendChild(actionTd);
+    dataTableBody.appendChild(tr);
+
   // 行数が3件を超えたら、古い行（先頭行）から削除する
     while (dataTableBody.rows.length > 3) {
     dataTableBody.deleteRow(0);
